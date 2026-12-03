@@ -6,7 +6,7 @@ from watchdog.events import FileSystemEventHandler
 import threading
 
 class AudioFileHandler(FileSystemEventHandler):
-    AUDIO_EXTENSIONS = {'.mp3', '.m4b', '.m4a', '.flac', '.ogg', '.wav', '.wma'}
+    AUDIO_EXTENSIONS = {'.mp3', '.m4b', '.m4a', '.mp4', '.flac', '.ogg', '.wav', '.wma'}
 
     def __init__(self, callback=None, on_change=None):
         self.callback = callback

@@ -144,7 +144,7 @@ class FileService:
             '%series_full%': f"{metadata.get('series', '')} {metadata.get('series_part', '')}".strip(),
         }
     
-    AUDIO_EXTENSIONS = {'.mp3', '.m4b', '.m4a', '.flac', '.ogg', '.wav', '.wma', '.aax', '.aa', '.m4p'}
+    AUDIO_EXTENSIONS = {'.mp3', '.m4b', '.m4a', '.mp4', '.flac', '.ogg', '.wav', '.wma', '.aax', '.aa', '.m4p'}
     _INDEX_TTL_SECONDS = 5.0
 
     def __init__(self):

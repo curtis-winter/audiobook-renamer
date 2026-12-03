@@ -14,7 +14,7 @@ from typing import Optional
 logger = logging.getLogger(__name__)
 
 class MetadataService:
-    AUDIO_EXTENSIONS = {'.mp3', '.m4b', '.m4a', '.flac', '.ogg', '.wav', '.wma'}
+    AUDIO_EXTENSIONS = {'.mp3', '.m4b', '.m4a', '.mp4', '.flac', '.ogg', '.wav', '.wma'}
     
     def read_metadata(self, file_path: str) -> dict:
         """Read metadata from audio file"""
